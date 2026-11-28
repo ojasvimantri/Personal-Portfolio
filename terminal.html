@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TeamSphere Interactive Developer Terminal">
+    <title>Developer Terminal | TeamSphere</title>
+        <link rel="stylesheet" href="../assets/css/terminal.css">
+</head>
+
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <a href="../index.html" class="brand">
+            <div class="brand-logo">T</div>
+            <div>
+                <h2>TeamSphere</h2>
+                <span>DEVELOPER PLATFORM</span>
+            </div>
+        </a>
+
+        <p class="nav-heading">WORKSPACE</p>
+
+        <nav>
+            <a href="../index.html">⌂ <span>Dashboard</span></a>
+            <a href="command-center.html">⌘ <span>Command Center</span></a>
+            <a href="project-explorer.html">▦ <span>Projects</span></a>
+            <a href="command-center.html">◈ <span>GitHub</span></a>
+            <a href="skill-intelligence.html">✧ <span>Skill Analytics</span></a>
+            <a href="resume.html">▤ <span>Certificates</span></a>
+        </nav>
+
+        <p class="nav-heading">DEVELOPER TOOLS</p>
+
+        <nav>
+            <a href="terminal.html" class="active">$_ <span>Terminal</span></a>
+            <a href="project-explorer.html">⌕ <span>Smart Search</span></a>
+            <a href="command-center.html">◫ <span>Control Center</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span class="online-dot"></span>
+            Terminal environment ready
+            <p>TeamSphere v2.0</p>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">Workspace / Developer Tools / Terminal</p>
+                <h1>Developer Terminal</h1>
+            </div>
+
+            <div class="top-actions">
+                <button id="themeToggle" class="theme-btn">☾</button>
+                <div class="profile-avatar">OM</div>
+            </div>
+
+        </header>
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <div>
+                <span class="eyebrow">INTERACTIVE DEVELOPMENT ENVIRONMENT</span>
+
+                <h2>Think. Type. <span>Execute.</span></h2>
+
+                <p>
+                    Explore TeamSphere through an interactive command-line
+                    experience. Execute commands, discover resources and
+                    navigate your developer workspace.
+                </p>
+
+            </div>
+
+            <div class="hero-icon">$_</div>
+
+        </section>
+
+        <!-- Terminal Information -->
+        <section class="terminal-stats">
+
+            <div class="stat-card">
+                <span>ENVIRONMENT</span>
+                <h3>TeamSphere CLI</h3>
+            </div>
+
+            <div class="stat-card">
+                <span>STATUS</span>
+                <h3><i class="online-dot"></i> Online</h3>
+            </div>
+
+            <div class="stat-card">
+                <span>AVAILABLE COMMANDS</span>
+                <h3>12+</h3>
+            </div>
+
+            <div class="stat-card">
+                <span>ACCESS LEVEL</span>
+                <h3>Public</h3>
+            </div>
+
+        </section>
+
+        <!-- Terminal Window -->
+        <section class="terminal-section">
+
+            <div class="terminal-header">
+
+                <div class="window-controls">
+                    <span class="red"></span>
+                    <span class="yellow"></span>
+                    <span class="green"></span>
+                </div>
+
+                <span class="terminal-title">teamsphere — terminal</span>
+
+                <button id="clearButton" class="clear-btn">
+                    Clear Terminal
+                </button>
+
+            </div>
+
+            <div class="terminal-body" id="terminalOutput">
+
+                <div class="welcome-message">
+                    <pre class="ascii-art">
+ _____                     _____       _
+|_   _|__  __ _ _ __ ___  / ____|_ __ | |__   ___ _ __ ___
+  | |/ _ \/ _` | '_ ` _ \| (___ | '_ \| '_ \ / _ \ '__/ _ \
+  | |  __/ (_| | | | | | |\___ \| |_) | | | |  __/ | |  __/
+  |_|\___|\__,_|_| |_| |_|_____/| .__/|_| |_|\___|_|  \___|
+                                |_|
+                    </pre>
+
+                    <h3>Welcome to TeamSphere CLI!</h3>
+
+                    <p>
+                        Your interactive developer workspace is ready.
+                    </p>
+
+                    <p class="hint">
+                        Type <b>help</b> to explore available commands.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <form id="terminalForm" class="terminal-input-area">
+
+                <span class="prompt">
+                    <b>visitor</b><span>@</span>teamsphere
+                    <strong>~ $</strong>
+                </span>
+
+                <input
+                    type="text"
+                    id="commandInput"
+                    placeholder="Type a command..."
+                    autocomplete="off"
+                    spellcheck="false"
+                    autofocus
+                >
+
+                <button type="submit">Run ↵</button>
+
+            </form>
+
+        </section>
+
+        <!-- Suggested Commands -->
+        <section class="commands-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Available Commands</h2>
+                    <p>Click any command to execute it instantly.</p>
+                </div>
+            </div>
+
+            <div class="commands-grid">
+
+                <button class="command-card" data-command="help">
+                    <code>help</code>
+                    <span>Show all commands</span>
+                    <b>↗</b>
+                </button>
+
+                <button class="command-card" data-command="about">
+                    <code>about</code>
+                    <span>About TeamSphere</span>
+                    <b>↗</b>
+                </button>
+
+                <button class="command-card" data-command="team">
+                    <code>team</code>
+                    <span>Meet our developers</span>
+                    <b>↗</b>
+                </button>
+
+                <button class="command-card" data-command="projects">
+                    <code>projects</code>
+                    <span>Explore projects</span>
+                    <b>↗</b>
+                </button>
+
+                <button class="command-card" data-command="skills">
+                    <code>skills</code>
+                    <span>Explore technologies</span>
+                    <b>↗</b>
+                </button>
+
+                <button class="command-card" data-command="github">
+                    <code>github</code>
+                    <span>GitHub dashboard</span>
+                    <b>↗</b>
+                </button>
+
+                <button class="command-card" data-command="contact">
+                    <code>contact</code>
+                    <span>Contact information</span>
+                    <b>↗</b>
+                </button>
+
+                <button class="command-card" data-command="date">
+                    <code>date</code>
+                    <span>Current date and time</span>
+                    <b>↗</b>
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <span>© 2026 TeamSphere</span>
+            <span>Built with curiosity & code.</span>
+        </footer>
+
+    </main>
+
+</div>
+
+
+
+    <script src="../assets/js/terminal.js"></script>
+</body>
+</html>

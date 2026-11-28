@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Explorer | TeamSphere</title>
+        <link rel="stylesheet" href="../assets/css/project-explorer.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="../index.html" class="logo">Team<span>Sphere.</span></a>
+    <nav>
+        <a href="#explorer">Projects</a>
+        <a href="#members">Our Team</a>
+        <a href="#lab">Demo Lab</a>
+
+    </nav>
+    <button id="themeToggle" class="theme-toggle">
+    🌙 Dark Mode
+</button>
+    <a href="../index.html" class="back-btn">← Back to Home</a>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="eyebrow">OUR TEAM • OUR INNOVATION</span>
+        <h1>Explore. Experiment.<br><span>Build Something Great.</span></h1>
+        <p>
+            Discover our learning journey, explore programming concepts
+            and experience interactive demonstrations.
+        </p>
+        <div class="hero-actions">
+            <a href="#explorer" class="primary-btn">Explore Projects ↓</a>
+            <a href="#lab" class="secondary-btn">Open Demo Lab ↗</a>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="visual-circle circle-one"></div>
+        <div class="visual-circle circle-two"></div>
+        <div class="visual-card">
+            <span class="visual-icon">⌘</span>
+            <h3>Ideas into Reality</h3>
+            <p>Learn • Build • Innovate</p>
+            <div class="visual-line"></div>
+            <div class="visual-bottom">
+                <span>TEAM OF 4</span>
+                <strong>2026</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="stats" id="members">
+    <div class="stat-card">
+        <span class="stat-icon">♧</span>
+        <h2 id="memberCount">04</h2>
+        <p>Team Members</p>
+    </div>
+    <div class="stat-card">
+        <span class="stat-icon">▣</span>
+        <h2 id="projectCount">00</h2>
+        <p>Published Projects</p>
+    </div>
+    <div class="stat-card">
+        <span class="stat-icon">⌘</span>
+        <h2>02</h2>
+        <p>Interactive Demos</p>
+    </div>
+    <div class="stat-card">
+        <span class="stat-icon">↗</span>
+        <h2>100%</h2>
+        <p>Learning Mindset</p>
+    </div>
+</section>
+
+<main>
+    <section class="section" id="explorer">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">DISCOVER OUR WORK</span>
+                <h2>Project Explorer</h2>
+                <p>Explore projects and contributions from our team.</p>
+            </div>
+            <span class="project-total" id="resultCount">0 Projects</span>
+        </div>
+
+        <div class="filter-panel">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput"
+                       placeholder="Search projects or technologies...">
+            </div>
+
+            <select id="memberFilter">
+                <option value="all">All Members</option>
+                <option value="Ojasvi Mantri">Ojasvi Mantri</option>
+                <option value="Riya Sharma">Riya Sharma</option>
+                <option value="Niharika Soni">Niharika Soni</option>
+                <option value="Rashi Jain">Rashi Jain</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="default">Default Order</option>
+                <option value="name">Name: A to Z</option>
+                <option value="member">Member Name</option>
+            </select>
+        </div>
+
+        <div class="project-grid" id="projectGrid"></div>
+
+        <div class="empty-state" id="emptyState">
+            <div class="empty-icon">⌁</div>
+            <h3>No projects published yet</h3>
+            <p>
+                Our team is currently learning and building.
+                Projects will appear here as they are completed.
+            </p>
+        </div>
+    </section>
+
+    <section class="section team-section">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">THE PEOPLE BEHIND THE IDEAS</span>
+                <h2>Meet Our Team</h2>
+                <p>Four learners. One shared journey.</p>
+            </div>
+        </div>
+
+        <div class="member-grid">
+            <div class="member-card">
+                <div class="avatar">OM</div>
+                <h3>Ojasvi Mantri</h3>
+                <p>Computer Science Student</p>
+                <span>Team Member 01</span>
+            </div>
+
+            <div class="member-card">
+                <div class="avatar">RS</div>
+                <h3>Riya Sharma</h3>
+                <p>Computer Science Student</p>
+                <span>Team Member 02</span>
+            </div>
+
+            <div class="member-card">
+                <div class="avatar">NS</div>
+                <h3>Niharika Soni</h3>
+                <p>Computer Science Student</p>
+                <span>Team Member 03</span>
+            </div>
+
+            <div class="member-card">
+                <div class="avatar">RJ</div>
+                <h3>Rashi Jain</h3>
+                <p>Computer Science Student</p>
+                <span>Team Member 04</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section lab-section" id="lab">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">LEARN BY DOING</span>
+                <h2>Interactive Demo Lab</h2>
+                <p>Experiment with programming and data structures.</p>
+            </div>
+            <span class="lab-label">LIVE PLAYGROUND</span>
+        </div>
+
+        <div class="demo-tabs">
+            <button class="demo-tab active" data-demo="linear">Linear Search</button>
+            <button class="demo-tab" data-demo="bubble">Bubble Sort</button>
+        </div>
+
+        <div class="demo-panel" id="linearDemo">
+            <div class="demo-info">
+                <span class="demo-number">01 / SEARCHING</span>
+                <h3>Linear Search Visualizer</h3>
+                <p>
+                    Find a target element by checking each array element
+                    one by one.
+                </p>
+                <div class="complexity">
+                    <span>Time Complexity <strong>O(n)</strong></span>
+                    <span>Space Complexity <strong>O(1)</strong></span>
+                </div>
+            </div>
+
+            <div class="playground">
+                <label>Array Elements (comma separated)</label>
+                <input id="linearArray" value="12, 5, 8, 20, 15, 7">
+
+                <label>Target Element</label>
+                <input id="linearTarget" type="number" value="20">
+
+                <button class="primary-btn run-btn" id="runLinear">
+                    ▶ Run Linear Search
+                </button>
+
+                <div class="array-display" id="linearOutput"></div>
+                <p class="demo-status" id="linearStatus">
+                    Enter a target and run the search.
+                </p>
+                <div class="step-info" id="linearSteps"></div>
+            </div>
+        </div>
+
+        <div class="demo-panel hidden" id="bubbleDemo">
+            <div class="demo-info">
+                <span class="demo-number">02 / SORTING</span>
+                <h3>Bubble Sort Visualizer</h3>
+                <p>
+                    Watch how adjacent elements are compared and swapped
+                    until the array is sorted.
+                </p>
+                <div class="complexity">
+                    <span>Time Complexity <strong>O(n²)</strong></span>
+                    <span>Space Complexity <strong>O(1)</strong></span>
+                </div>
+            </div>
+
+            <div class="playground">
+                <label>Array Elements (comma separated)</label>
+                <input id="bubbleArray" value="5, 2, 8, 1, 4">
+
+                <button class="primary-btn run-btn" id="runBubble">
+                    ▶ Start Bubble Sort
+                </button>
+
+                <div class="array-display" id="bubbleOutput"></div>
+                <p class="demo-status" id="bubbleStatus">
+                    Press start to see the sorting process.
+                </p>
+                <div class="step-info" id="bubbleSteps"></div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>Team<span>Sphere.</span></h3>
+    <p>Learning together. Growing together.</p>
+    <small>© 2026 TeamSphere | All Rights Reserved</small>
+</footer>
+
+
+
+    <script src="../assets/js/project-explorer.js"></script>
+</body>
+</html>
+yrr isko thoda acha akr skte hai kya ai na na age real website lage 

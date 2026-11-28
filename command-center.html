@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TeamSphere Command Center">
+    <title>Command Center | TeamSphere</title>
+
+        <link rel="stylesheet" href="../assets/css/command-center.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <aside class="sidebar">
+        <a href="../index.html" class="brand">
+            <div class="brand-icon">T</div>
+            <div>
+                <strong>TeamSphere</strong>
+                <small>DEVELOPER PLATFORM</small>
+            </div>
+        </a>
+
+        <div class="side-label">WORKSPACE</div>
+
+        <nav class="side-nav">
+            <a href="../index.html">⌂ <span>Dashboard</span></a>
+            <a href="project-explorer.html">▦ <span>Projects</span></a>
+            <a href="command-center.html">⌘ <span>GitHub</span></a>
+            <a href="skill-intelligence.html">◈ <span>Skill Analytics</span></a>
+            <a href="resume.html">✧ <span>Certificates</span></a>
+            <a href="resume.html">▤ <span>Resume Center</span></a>
+            <a href="../index.html">⇄ <span>Compare Developers</span></a>
+        </nav>
+
+        <div class="side-label">QUICK TOOLS</div>
+
+        <nav class="side-nav">
+            <a href="terminal.html">⌘ <span>Developer Terminal</span></a>
+            <a href="project-explorer.html">⌕ <span>Smart Search</span></a>
+            <a href="command-center.html">◫ <span>Control Center</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-note">
+                <span class="status-dot"></span>
+                All systems operational
+            </div>
+            <p>TeamSphere v2.0</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">Workspace / <strong>Command Center</strong></div>
+                <h2>Command Center</h2>
+            </div>
+
+            <div class="top-actions">
+                <button class="theme-btn" id="themeToggle">☾</button>
+                <div class="user-avatar">OM</div>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <div class="welcome-text">
+                <span class="eyebrow">TEAMSPHERE INTELLIGENCE</span>
+                <h1>Everything starts with<br><span>one command.</span></h1>
+                <p>Navigate your developer workspace, discover projects and access team resources instantly.</p>
+            </div>
+
+            <div class="welcome-graphic">
+                <div class="graphic-circle">
+                    <div class="graphic-inner">⌘</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="search-heading">
+                <div>
+                    <h3>What are you looking for?</h3>
+                    <p>Search anything across TeamSphere.</p>
+                </div>
+                <span class="shortcut">CTRL + K</span>
+            </div>
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+                <input type="text" id="mainSearch"
+                    placeholder="Search pages, members, projects, tools...">
+                <span class="search-key">↵</span>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="pages">Pages</button>
+                <button class="filter" data-filter="members">Members</button>
+                <button class="filter" data-filter="tools">Tools</button>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <div>
+                    <h3>Quick Access</h3>
+                    <p>Your frequently used workspace destinations.</p>
+                </div>
+                <span class="section-count">06 SHORTCUTS</span>
+            </div>
+
+            <div class="quick-grid" id="quickGrid">
+
+                <a href="../index.html" class="quick-card" data-category="pages" data-search="dashboard home overview">
+                    <div class="card-icon blue">⌂</div>
+                    <div class="card-info">
+                        <h4>Dashboard</h4>
+                        <p>Return to main workspace</p>
+                    </div>
+                    <span class="card-arrow">↗</span>
+                </a>
+
+                <a href="project-explorer.html" class="quick-card" data-category="pages" data-search="projects explorer portfolio">
+                    <div class="card-icon purple">▦</div>
+                    <div class="card-info">
+                        <h4>Project Explorer</h4>
+                        <p>Explore team projects</p>
+                    </div>
+                    <span class="card-arrow">↗</span>
+                </a>
+
+                <a href="skill-intelligence.html" class="quick-card" data-category="pages" data-search="skills analytics radar">
+                    <div class="card-icon green">◈</div>
+                    <div class="card-info">
+                        <h4>Skill Analytics</h4>
+                        <p>Explore technical skills</p>
+                    </div>
+                    <span class="card-arrow">↗</span>
+                </a>
+
+                <a href="command-center.html" class="quick-card" data-category="pages" data-search="github repositories contributions">
+                    <div class="card-icon dark">⌘</div>
+                    <div class="card-info">
+                        <h4>GitHub Dashboard</h4>
+                        <p>View developer repositories</p>
+                    </div>
+                    <span class="card-arrow">↗</span>
+                </a>
+
+                <a href="resume.html" class="quick-card" data-category="pages" data-search="certificates achievements awards">
+                    <div class="card-icon orange">✧</div>
+                    <div class="card-info">
+                        <h4>Certificates</h4>
+                        <p>Achievements and credentials</p>
+                    </div>
+                    <span class="card-arrow">↗</span>
+                </a>
+
+                <a href="terminal.html" class="quick-card" data-category="tools" data-search="terminal commands developer">
+                    <div class="card-icon pink">$_</div>
+                    <div class="card-info">
+                        <h4>Developer Terminal</h4>
+                        <p>Execute workspace commands</p>
+                    </div>
+                    <span class="card-arrow">↗</span>
+                </a>
+
+            </div>
+            <p class="empty-state" id="emptyState" hidden>No matching results found.</p>
+        </section>
+
+        <section class="content-section members-section">
+            <div class="section-heading">
+                <div>
+                    <h3>Developer Directory</h3>
+                    <p>Jump directly to a team member's portfolio.</p>
+                </div>
+                <span class="section-count">04 MEMBERS</span>
+            </div>
+
+            <div class="member-grid">
+
+                <a href="../members/ojasvi.html" class="member-card" data-category="members" data-search="ojasvi mantri">
+                    <div class="member-avatar avatar-one">OM</div>
+                    <div><h4>Ojasvi Mantri</h4><p>Computer Science Student</p></div>
+                    <span>↗</span>
+                </a>
+
+                <a href="../members/riya.html" class="member-card" data-category="members" data-search="riya sharma">
+                    <div class="member-avatar avatar-two">RS</div>
+                    <div><h4>Riya Sharma</h4><p>Computer Science Student</p></div>
+                    <span>↗</span>
+                </a>
+
+                <a href="../members/niharika.html" class="member-card" data-category="members" data-search="niharika soni">
+                    <div class="member-avatar avatar-three">NS</div>
+                    <div><h4>Niharika Soni</h4><p>Computer Science Student</p></div>
+                    <span>↗</span>
+                </a>
+
+                <a href="../members/rashi.html" class="member-card" data-category="members" data-search="rashi jain">
+                    <div class="member-avatar avatar-four">RJ</div>
+                    <div><h4>Rashi Jain</h4><p>Computer Science Student</p></div>
+                    <span>↗</span>
+                </a>
+
+            </div>
+        </section>
+
+        <footer>
+            <span>© 2026 TeamSphere</span>
+            <span>Designed for developers, built for collaboration.</span>
+        </footer>
+
+    </main>
+</div>
+
+<!-- Command Palette -->
+<div class="palette-overlay" id="paletteOverlay">
+    <div class="palette">
+
+        <div class="palette-search">
+            <span>⌕</span>
+            <input type="text" id="paletteSearch"
+                placeholder="Type a command or search...">
+            <button id="closePalette">ESC</button>
+        </div>
+
+        <div class="palette-label">SUGGESTED DESTINATIONS</div>
+
+        <div class="palette-results" id="paletteResults">
+
+            <a href="../index.html" data-search="home dashboard">
+                <span>⌂</span> Dashboard
+                <small>↵</small>
+            </a>
+
+            <a href="project-explorer.html" data-search="projects">
+                <span>▦</span> Project Explorer
+                <small>↵</small>
+            </a>
+
+            <a href="terminal.html" data-search="terminal commands">
+                <span>$_</span> Developer Terminal
+                <small>↵</small>
+            </a>
+
+            <a href="resume.html" data-search="certificates achievements">
+                <span>✧</span> Certificates
+                <small>↵</small>
+            </a>
+
+            <a href="command-center.html" data-search="team analytics control center">
+                <span>◫</span> Team Control Center
+                <small>↵</small>
+            </a>
+
+        </div>
+
+        <div class="palette-footer">
+            <span>↑↓ Navigate</span>
+            <span>↵ Select</span>
+            <span>ESC Close</span>
+        </div>
+
+    </div>
+</div>
+
+
+
+    <script src="../assets/js/command-center.js"></script>
+</body>
+</html>

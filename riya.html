@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ojasvi Mantri | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/riya.css">
+</head>
+
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="glow" id="glow"></div>
+
+<div class="window glass">
+
+  <div class="topbar">
+    <span class="hi">Hi, Welcome!</span>
+    <div class="top-actions">
+      <button class="pill glass" id="themeBtn" aria-label="Toggle theme">☼</button>
+      <a href="../index.html#team" class="pill glass">← Back to Team</a>
+      <a href="#contact" class="pill glass" data-go="contact">Contact me <i></i></a>
+    </div>
+  </div>
+
+  <nav class="side glass" aria-label="Sections">
+    <button class="on" data-go="home" aria-label="Home" title="Home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg></button>
+    <button data-go="about" aria-label="About" title="About"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></button>
+    <button data-go="skills" aria-label="Skills" title="Skills"><svg viewBox="0 0 24 24"><path d="M5 21V10M12 21V4M19 21v-7"/></svg></button>
+    <button data-go="journey" aria-label="Journey" title="Journey"><svg viewBox="0 0 24 24"><path d="M4 21V4M4 5h13l-2 4 2 4H4"/></svg></button>
+    <button data-go="projects" aria-label="Projects" title="Projects"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></button>
+    <button data-go="certificates" aria-label="Certificates" title="Certificates"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg></button>
+    <button data-go="contact" aria-label="Contact" title="Contact"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></button>
+  </nav>
+
+  <div class="stage">
+
+    <!-- HOME -->
+    <section class="panel on" id="home">
+      <div class="hero-card glass tilt">
+        <div>
+          <h1><b>Computer Science</b> Student: Turning Ideas into Reality</h1>
+          <p class="typing">I am a <b id="typing"></b><span class="cursor">|</span></p>
+          <p>I'm <b>RIYA SHARMA </b>, a passionate Computer Science student at Global Institute of Technology, Jaipur, who loves turning ideas into reality through code.</p>
+        </div>
+        <a href="#about" class="cta" data-go="about">EXPLORE MY PORTFOLIO <span>→</span></a>
+      </div>
+      <div class="photo glass tilt">
+        <span class="initials">OM</span>
+        <!-- Put your photo in the same folder and name it ojasvi.jpg -->
+        <img src="https://th.bing.com/th/id/OIP.pKcB0FmQ0yuthxrtVLrBwQHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ojasvi Mantri" onerror="this.remove()">
+      </div>
+      <div class="socials">
+        <a class="glass" href="mailto:25EGJCS152@gitjaipur.com" aria-label="Email">&#9993;</a>
+        <!-- Add GitHub / LinkedIn when you have the links:
+        <a class="glass" href="YOUR_GITHUB_LINK" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+        <a class="glass" href="YOUR_LINKEDIN_LINK" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a> -->
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="panel" id="about">
+      <div class="box glass">
+        <h2>About <b>Me</b></h2>
+        <p>Hey, I'm <b>RIYA SHARMA </b>, a passionate Computer Science student with a curiosity for technology and a love for turning ideas into reality through code.</p>
+        <p>I enjoy exploring programming and web development, experimenting with new technologies, and building my skills one line of code at a time.</p>
+        <p>I'm currently pursuing my B.Tech in Computer Science and on a journey to become a creative and skilled developer. I believe in learning by doing, thinking beyond limits, and growing with every challenge.</p>
+        <p class="quote">Dream big. Code smart. Keep creating.</p>
+      </div>
+      <div class="box glass">
+        <h2>Quick <b>Facts</b></h2>
+        <div class="stats">
+          <div class="glass"><strong class="count" data-to="5">0</strong><span>Skills</span></div>
+          <div class="glass"><strong class="count" data-to="3">0</strong><span>Learning</span></div>
+        </div>
+        <div class="facts">
+          <div><span>Name:</span> RIYA SHARMA</div>
+          <div><span>Degree:</span> B.Tech Computer Science</div>
+          <div><span>College:</span> Global Institute of Technology, Jaipur</div>
+          <div><span>Email:</span> 25EGJCS186@gitjaipur.com</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="panel" id="skills">
+      <div class="box glass">
+        <h2>My <b>Skills</b></h2>
+        <div class="chips">
+          <span class="glass tilt">C</span><span class="glass tilt">C++</span><span class="glass tilt">HTML</span><span class="glass tilt">CSS</span><span class="glass tilt">JavaScript</span>
+        </div>
+        <h2 class="gap">Currently <b>Learning</b></h2>
+        <div class="chips">
+          <span class="glass tilt">JavaScript</span><span class="glass tilt">Frontend Development</span><span class="glass tilt">DSA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="panel" id="journey">
+      <div class="box glass">
+        <h2>Learning <b>Roadmap</b></h2>
+        <ol class="road">
+          <li class="done"><i></i><div><h3>Started B.Tech CSE</h3><p>Global Institute of Technology, Jaipur</p></div><em>Done</em></li>
+          <li class="done"><i></i><div><h3>C and C++</h3><p>Programming fundamentals and logic</p></div><em>Done</em></li>
+          <li class="done"><i></i><div><h3>HTML and CSS</h3><p>Structure and styling of web pages</p></div><em>Done</em></li>
+          <li class="now"><i></i><div><h3>JavaScript and Frontend</h3><p>Making websites interactive</p></div><em>Learning</em></li>
+          <li class="now"><i></i><div><h3>Data Structures and Algorithms</h3><p>Problem solving with DSA</p></div><em>Learning</em></li>
+          <li><i></i><div><h3>Build real projects</h3><p>Apply everything in practice</p></div><em>Next</em></li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- CERTIFICATES -->
+    <section class="panel" id="certificates">
+      <div class="box glass">
+        <h2>My <b>Certificates</b></h2>
+        <div class="tabs">
+          <button class="tab on" data-f="all">All</button>
+          <button class="tab" data-f="programming">Programming</button>
+          <button class="tab" data-f="web">Web</button>
+        </div>
+        <!-- To add a real certificate: remove "soon", add data-img="cert1.jpg",
+             and change the title and issuer. Clicking it opens the image. -->
+        <div class="certs">
+          <div class="cert glass soon" data-cat="programming"><span class="badge">Coming soon</span><h3>Certificate title</h3><p>Issuer · Year</p></div>
+          <div class="cert glass soon" data-cat="web"><span class="badge">Coming soon</span><h3>Certificate title</h3><p>Issuer · Year</p></div>
+          <div class="cert glass soon" data-cat="programming web"><span class="badge">Coming soon</span><h3>Certificate title</h3><p>Issuer · Year</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="panel" id="contact">
+      <div class="box glass">
+        <h2>Let's <b>Connect</b></h2>
+        <p>Have a question or want to work together? Send me an email.</p>
+        <div class="contact-list">
+          <a class="glass" href="mailto:25EGJCS152@gmail.com">&#9993; &nbsp;25EGJCS186@gitjaipur.com</a>
+        </div>
+      </div>
+      <div class="box glass">
+        <h2>Send a <b>Message</b></h2>
+        <form id="mailForm">
+          <input class="glass" id="fName" placeholder="Your name" required>
+          <textarea class="glass" id="fMsg" rows="4" placeholder="Your message" required></textarea>
+          <button class="cta" type="submit">SEND MESSAGE <span>→</span></button>
+        </form>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden><img id="lbImg" alt="Certificate"><button id="lbClose" aria-label="Close">✕</button></div>
+
+
+
+    <script src="../assets/js/riya.js"></script>
+</body>
+</html>
+

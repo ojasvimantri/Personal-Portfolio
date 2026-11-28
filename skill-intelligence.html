@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Intelligence | TeamSphere</title>
+        <link rel="stylesheet" href="../assets/css/skill-intelligence.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="project-explorer.html" class="logo">
+            Team<span>Sphere.</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#skills">My Skills</a>
+            <a href="#roadmap">Learning Roadmap</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="themeToggle" class="theme-btn">🌙</button>
+            <a href="project-explorer.html" class="back-btn">← Back to Projects</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">TEAMSPHERE / SKILL INTELLIGENCE</span>
+            <h1>Understand Your Skills.<br><span>Build Your Future.</span></h1>
+            <p>
+                Track your technical abilities, explore your strengths
+                and follow a structured learning roadmap.
+            </p>
+            <a href="#skills" class="primary-btn">Explore Skills ↓</a>
+        </div>
+
+        <div class="hero-card">
+            <div class="hero-icon">📊</div>
+            <h3>Skill Intelligence</h3>
+            <p>Your learning journey, visualized.</p>
+            <div class="mini-stats">
+                <div>
+                    <strong id="totalSkills">8</strong>
+                    <span>Skills</span>
+                </div>
+                <div>
+                    <strong id="completedGoals">0</strong>
+                    <span>Goals Done</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dashboard -->
+    <section class="section" id="dashboard">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">OVERVIEW</span>
+                <h2>Skill Dashboard</h2>
+                <p>A quick overview of your technical development.</p>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-icon">💻</span>
+                <h3 id="skillCount">08</h3>
+                <p>Total Skills</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">⚡</span>
+                <h3 id="averageLevel">0%</h3>
+                <p>Average Skill Level</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">🎯</span>
+                <h3 id="goalCount">04</h3>
+                <p>Learning Goals</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">🏆</span>
+                <h3 id="goalProgress">0%</h3>
+                <p>Roadmap Progress</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skill Analysis -->
+    <section class="section" id="skills">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">ANALYTICS</span>
+                <h2>Technical Skill Analysis</h2>
+                <p>Visualize your strengths across different technologies.</p>
+            </div>
+        </div>
+
+        <div class="analysis-grid">
+
+            <div class="panel chart-panel">
+                <div class="panel-heading">
+                    <h3>Skill Radar Analysis</h3>
+                    <span class="live-tag">LIVE VIEW</span>
+                </div>
+
+                <canvas id="skillChart"></canvas>
+
+                <p class="chart-note">
+                    Sample self-assessment levels. Update the values in JavaScript
+                    to match your actual skills.
+                </p>
+            </div>
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <h3>Skill Distribution</h3>
+                </div>
+
+                <div id="categoryStats" class="category-stats"></div>
+            </div>
+
+        </div>
+
+        <!-- Skill List -->
+        <div class="skills-panel panel">
+            <div class="panel-heading skill-heading">
+                <div>
+                    <h3>My Technical Skills</h3>
+                    <p>Explore skills by technology category.</p>
+                </div>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="All">All</button>
+                <button class="filter-btn" data-category="Programming">Programming</button>
+                <button class="filter-btn" data-category="Frontend">Frontend</button>
+                <button class="filter-btn" data-category="DSA">DSA</button>
+                <button class="filter-btn" data-category="Tools">Tools</button>
+            </div>
+
+            <div id="skillsContainer" class="skills-grid"></div>
+        </div>
+    </section>
+
+    <!-- Learning Roadmap -->
+    <section class="section roadmap-section" id="roadmap">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">GROWTH PLAN</span>
+                <h2>Learning Roadmap</h2>
+                <p>Track your learning goals and mark completed milestones.</p>
+            </div>
+        </div>
+
+        <div class="roadmap-progress">
+            <div class="progress-info">
+                <span>Overall Roadmap Progress</span>
+                <strong id="roadmapPercentage">0%</strong>
+            </div>
+            <div class="progress-track">
+                <div id="roadmapBar" class="progress-fill"></div>
+            </div>
+        </div>
+
+        <div id="roadmapContainer" class="roadmap-grid"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Team<span>Sphere.</span></h3>
+        <p>Learn. Improve. Build. Repeat.</p>
+        <p class="copyright">© 2026 TeamSphere | Skill Intelligence Dashboard</p>
+    </footer>
+
+    
+
+    <script src="../assets/js/skill-intelligence.js"></script>
+</body>
+</html>
